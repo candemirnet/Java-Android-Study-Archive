@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    tools:context=".MainActivity">
+    
+    <com.google.android.material.progressindicator.CircularProgressIndicator
+        android:id="@+id/bookProgress"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:indeterminate="false"
+        app:indicatorSize="100dp"
+        app:trackThickness="12dp"
+        app:indicatorColor="#000000"
+        app:trackColor="#737272"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/proressText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="%0"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="200dp"
+        android:layout_height="wrap_content">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/et_progress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Sayfa Sayisi"
+            android:inputType="number"
+            android:layout_marginBottom="16dp"/>
+
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnAddPage"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:background="@drawable/buttonbackground"
+        android:text="Bir Sayfa Oku" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnGoToTabLayout"
+        android:layout_width="150dp"
+        android:layout_marginTop="20dp"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:background="@drawable/design"
+        android:text="TabLayout Sayfasina Gex" />
+    
+
+</LinearLayout>

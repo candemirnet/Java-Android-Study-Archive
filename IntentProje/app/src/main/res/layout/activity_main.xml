@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E79C37"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/textViewKayıtOl"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="160dp"
+        android:background="#000000"
+        android:text="Kayıt Ol"
+        android:textColor="#E99122"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/editTextKullanici"
+        android:layout_width="240dp"
+        android:layout_height="35dp"
+        android:layout_marginTop="28dp"
+        android:background="#000000"
+        android:ems="10"
+        android:hint="Kullanici Adi Giriniz"
+        android:inputType="text"
+        android:textColor="#E99122"
+        android:textColorHint="#FB8C00"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewKayıtOl" />
+
+    <EditText
+        android:id="@+id/editTextTel"
+        android:layout_width="240dp"
+        android:layout_height="35dp"
+        android:layout_marginTop="28dp"
+        android:background="#000000"
+        android:ems="10"
+        android:hint="Telefon  No Girin"
+        android:inputType="text"
+        android:textColor="#E99122"
+        android:textColorHint="#FB8C00"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/editTextSifre" />
+
+    <EditText
+        android:id="@+id/editTextSifre"
+        android:layout_width="240dp"
+        android:layout_height="35dp"
+        android:layout_marginTop="28dp"
+        android:background="#000000"
+        android:ems="10"
+        android:hint="Sifre Giriniz"
+        android:inputType="text"
+        android:textColor="#E99122"
+        android:textColorHint="#FB8C00"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/editTextKullanici" />
+
+    <Button
+        android:id="@+id/buttonKayitOl"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:background="#000000"
+        android:onClick="btnKayitOl"
+        android:text="Kayit Ol"
+        android:textColor="#FB8C00"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/editTextTel" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

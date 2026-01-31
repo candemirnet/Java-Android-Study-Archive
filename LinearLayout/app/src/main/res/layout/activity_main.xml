@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:padding="15dp"
+    android:orientation="vertical"
+    tools:context=".MainActivity">  <!-- padding her tarafa bosluk ekler -->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:id="@+id/kayit_ol_activity_textview_tittle"
+        android:text="Kayit ol"
+        android:textSize="19sp"
+        android:textColor="@color/textColor"
+        android:textStyle="bold"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="50dp"/>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:orientation="horizontal"
+        android:layout_gravity="center"
+        android:layout_marginTop="30dp"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:orientation="horizontal"
+            android:layout_height="wrap_content">
+            <TextView
+                android:layout_width="wrap_content"
+                android:text="Ad:"
+                android:textSize="16sp"
+                android:textColor="@color/textColor"
+                android:textStyle="bold"
+                android:layout_gravity="center"
+                android:layout_height="wrap_content"/>
+            <EditText
+                android:layout_width="150dp"
+                android:hint="Adiniz:"
+                android:textAlignment="center"
+                android:layout_marginLeft="10dp"
+                android:textColor="@color/textColor"
+                android:textColorHint="@color/editTxtColor"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginLeft="15dp"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:text="Soyad:"
+                android:textSize="16sp"
+                android:textColor="@color/textColor"
+                android:textStyle="bold"
+                android:layout_gravity="center"
+                android:layout_height="wrap_content"/>
+            <EditText
+                android:layout_width="150dp"
+                android:hint="Soy adiniz:"
+                android:textAlignment="center"
+                android:layout_marginLeft="10dp"
+                android:textColor="@color/textColor"
+                android:textColorHint="@color/editTxtColor"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+
+    </LinearLayout> <!-- Design by name and surname   -->
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:orientation="horizontal"
+        android:layout_gravity="center"
+        android:layout_marginTop="15dp"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:orientation="horizontal"
+            android:layout_height="wrap_content">
+            <TextView
+                android:layout_width="wrap_content"
+                android:text="Yas:"
+                android:textSize="16sp"
+                android:textColor="@color/textColor"
+                android:textStyle="bold"
+                android:layout_gravity="center"
+                android:layout_height="wrap_content"/>
+            <EditText
+                android:layout_width="150dp"
+                android:hint="Yasiniz:"
+                android:textAlignment="center"
+                android:layout_marginLeft="10dp"
+                android:textColor="@color/textColor"
+                android:textColorHint="@color/editTxtColor"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginLeft="15dp"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:text="Sehir:"
+                android:textSize="16sp"
+                android:textColor="@color/textColor"
+                android:textStyle="bold"
+                android:layout_gravity="center"
+                android:layout_height="wrap_content"/>
+            <EditText
+                android:layout_width="150dp"
+                android:hint="Sehiriniz:"
+                android:textAlignment="center"
+                android:layout_marginLeft="10dp"
+                android:textColor="@color/textColor"
+                android:textColorHint="@color/editTxtColor"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+
+    </LinearLayout> <!-- Design by age and city -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:orientation="vertical"
+        android:layout_marginTop="30dp"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:textSize="19sp"
+            android:textColor="@color/textColor"
+            android:text="Hobileriniz"
+            android:layout_gravity="center"
+            android:textStyle="bold"
+            android:layout_height="wrap_content"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:orientation="horizontal"
+            android:layout_gravity="center"
+            android:layout_marginTop="15dp"
+            android:layout_height="wrap_content">
+            
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:text="Yazilim"
+                android:layout_height="wrap_content"/>
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:text="Oyun"
+                android:layout_marginLeft="10dp"
+                android:layout_height="wrap_content"/>
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:text="Yuzme"
+                android:layout_height="wrap_content"/>
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:text="Futbol"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+
+    </LinearLayout> <!-- Design by hobies -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:orientation="horizontal"
+        android:layout_marginTop="30dp"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:layout_height="wrap_content">
+        <TextView
+            android:layout_width="wrap_content"
+            android:text="Hakkinda:"
+            android:textStyle="bold"
+            android:textColor="@color/textColor"
+            android:textSize="16sp"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:hint="Hakkinizda Bolumu"
+            android:inputType="textMultiLine"
+            android:textColor="@color/textColor"
+            android:layout_height="100dp"/>
+    </LinearLayout> <!-- Design by about -->
+
+    <Button
+        android:layout_width="120dp"
+        android:text="Kayit Ol"
+        android:layout_marginTop="20dp"
+        android:layout_gravity="center"
+        android:textSize="19sp"
+        android:textAllCaps="false"
+        android:textStyle="bold"
+        android:textColor="@color/textColor"
+        android:background="@color/black"
+        android:layout_height="50dp"/>
+
+</LinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name = "ItemSelectedColor">#01B8A7</color>
+    <color name = "ItemUnSelectedColor">#4BDBEF</color>
+    <color name =  "HomeFragmentBgColor">#F4511E</color>
+    <color name =  "searchFragmentBgColor">#3949AB</color>
+    <color name =  "profileFragmentBgColor">#9E8314</color>
+
+</resources>

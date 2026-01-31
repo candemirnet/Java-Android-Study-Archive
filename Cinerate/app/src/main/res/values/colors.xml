@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Dark Theme Colors -->
+    <color name = "background_dark">#121212</color>
+    <color name = "surface_dark">#1E1E1E</color>
+    <color name = "surface_variant">#2A2A2A</color>
+
+    <!-- Accent Colors -->
+    <color name = "accent_primary">#00BCD4</color>
+    <color name = "accent_secondary">#26C6DA</color>
+    <color name = "accent_light">#4DD0E1</color>
+
+
+
+
+
+    <!-- Bottom Navigation -->
+    <color name="bottom_nav_selected">#00BCD4</color>
+    <color name="bottom_nav_unselected">#757575</color>
+    <color name = "bottom_nav_color">#FFFFFF</color>
+
+    <!-- Card Background -->
+
+
+    <!-- Status Bar -->
+    <color name="status_bar">#000000</color>
+
+
+    <!-- Primary Colors -->
+    <color name="primary_color">#1A1A1A</color>
+    <color name="primary_dark_color">#000000</color>
+    <color name="accent_color">#00E5FF</color> <!-- Turkuaz -->
+
+    <!-- Background Colors -->
+    <color name="background_color">#121212</color>
+    <color name="card_background">#1E1E1E</color>
+    <color name="surface_color">#2A2A2A</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="text_hint">#707070</color>
+    <color name="text_disabled">#61FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="success_color">#4CAF50</color>
+    <color name="error_color">#F44336</color>
+    <color name="warning_color">#FF9800</color>
+
+    <!-- Rating Colors -->
+    <color name="rating_excellent">#4CAF50</color> <!-- 8+ -->
+    <color name="rating_good">#FFC107</color>     <!-- 6-7.9 -->
+    <color name="rating_average">#FF9800</color>  <!-- 4-5.9 -->
+    <color name="rating_poor">#F44336</color>     <!-- <4 -->
+
+    <!-- Transparent Colors -->
+    <color name="black_overlay">#80000000</color>
+    <color name="dark_overlay">#CC000000</color>
+
+</resources>

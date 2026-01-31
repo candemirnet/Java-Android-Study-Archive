@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:context=".AddBookActivity">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:padding="10dp"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="wrap_content"
+            android:gravity="center"
+            android:layout_centerInParent="true"
+            android:layout_height="wrap_content">
+            <ImageView
+                android:layout_width="240dp"
+                android:scaleType="fitXY"
+                android:background="@color/black"
+                android:onClick="resimSec"
+                android:id="@+id/add_book_activity_imageViewBookImage"
+                android:layout_height="300dp"/>
+
+            <EditText
+                android:layout_width="350dp"
+                android:id="@+id/add_book_activity_editTextBookName"
+                android:hint="Kitap Ismini Giriniz"
+                android:layout_marginTop="50dp"
+                android:textAlignment="center"
+                android:layout_height="50dp"/>
+
+            <EditText
+                android:layout_width="350dp"
+                android:layout_marginTop="15dp"
+                android:id="@+id/add_book_activity_editTextBookAuthor"
+                android:hint="Kitap Yazarini Giriniz"
+                android:textAlignment="center"
+                android:layout_height="50dp"/>
+
+            <EditText
+                android:layout_width="350dp"
+                android:layout_marginTop="15dp"
+                android:id="@+id/add_book_activity_editTextBookSummary"
+                android:hint="Kitap Ozetini Giriniz"
+                android:textAlignment="center"
+                android:layout_height="50dp"/>
+
+            <Button
+                android:layout_width="230dp"
+                android:text="Kaydet"
+                android:layout_marginTop="25dp"
+                android:onClick="kitapKaydet"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:textColor="#000000"
+                android:textAllCaps="false"
+                android:layout_height="50dp"/>
+
+        </LinearLayout>
+
+    </RelativeLayout>
+
+</ScrollView>

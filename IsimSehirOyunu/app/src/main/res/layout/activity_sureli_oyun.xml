@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#838181"
+    tools:context=".SureliOyunActivity">
+
+    <Button
+        android:id="@+id/btnTahminSureli"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:layout_marginEnd="44dp"
+        android:background="#FB8C00"
+        android:onClick="btnTahminEtSureli"
+        android:text="Tahminde Bulun"
+        android:textColor="#040404"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/editTxtTahminSureli" />
+
+    <Button
+        android:id="@+id/btnHarfAlSureli"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="44dp"
+        android:layout_marginTop="50dp"
+        android:background="#FB8C00"
+        android:onClick="btnHarfAlSureli"
+        android:text="Harf Al"
+        android:textColor="#040404"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/editTxtTahminSureli" />
+
+    <EditText
+        android:id="@+id/editTxtTahminSureli"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="200dp"
+        android:ems="10"
+        android:hint="Tahmini Gir"
+        android:inputType="text"
+        android:textAlignment="center"
+        android:textColorHint="#020202"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="@+id/txtToplamPuanSureli"
+        app:layout_constraintHorizontal_bias="0.538"
+        app:layout_constraintStart_toStartOf="@+id/txtToplamPuanSureli"
+        app:layout_constraintTop_toBottomOf="@+id/txtToplamPuanSureli" />
+
+    <TextView
+        android:id="@+id/txtToplamPuanSureli"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="84dp"
+        android:text="Toplam Bolum Puani: 0"
+        android:textColor="#000000"
+        android:textSize="19sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/txtBilgiSureli"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:textColor="#000000"
+        android:textSize="21sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="@+id/txtToplamPuanSureli"
+        app:layout_constraintStart_toStartOf="@+id/txtToplamPuanSureli"
+        app:layout_constraintTop_toBottomOf="@+id/txtToplamPuanSureli" />
+
+    <TextView
+        android:id="@+id/txtiLHarfSureli"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:textColor="#000000"
+        android:textSize="21sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="@+id/txtBilgiSureli"
+        app:layout_constraintStart_toStartOf="@+id/txtBilgiSureli"
+        app:layout_constraintTop_toBottomOf="@+id/txtBilgiSureli" />
+
+    <TextView
+        android:id="@+id/txtSure"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="36dp"
+        android:text="3:00"
+        android:textColor="#000000"
+        android:textSize="21sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btnTekrarOynat"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:background="#FB8C00"
+        android:onClick="btnTekrarOyna"
+        android:text="Tekrar Oynat"
+        android:textColor="#000000"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnHarfAlSureli" />
+</androidx.constraintlayout.widget.ConstraintLayout>

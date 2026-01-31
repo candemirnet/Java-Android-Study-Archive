@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="300dp"
+    android:viewportWidth="200"
+    android:viewportHeight="300">
+
+    <!-- Arka plan (tam dikdörtgen) -->
+    <path
+        android:fillColor="#2A2A2A"
+        android:pathData="M0,0 H200 V300 H0 Z" />
+
+    <!-- Ortadaki dörtgen şekil (ok gibi olan) -->
+    <path
+        android:fillColor="#555555"
+        android:pathData="M100,120 L120,140 L100,160 L80,140 Z" />
+
+    <!-- İlk ince yatay çubuk -->
+    <path
+        android:fillColor="#555555"
+        android:pathData="M60,200 h80 a4,4 0 0 1 0,8 h-80 a4,4 0 0 1 0,-8 Z" />
+
+    <!-- İkinci ince yatay çubuk -->
+    <path
+        android:fillColor="#444444"
+        android:pathData="M70,220 h60 a3,3 0 0 1 0,6 h-60 a3,3 0 0 1 0,-6 Z" />
+
+</vector>
